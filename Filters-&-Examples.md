@@ -25,8 +25,9 @@ reference tables: course_dim, course_section_dim, enrollment_dim, user_dim
 
 ## [___embulk-filter-row___](https://github.com/sonots/embulk-filter-row)
 
-    allows you to ignore and filter rows with SQL like syntax
-    great for ignoring rows from last school year
+Allows you to ignore and filter rows with SQL like syntax.
+Great for ignoring rows from last school year
+
 ```yaml
 filters:
   - type: row
@@ -35,8 +36,8 @@ filters:
 
 ## [___embulk-filter-unique___](https://github.com/naota/embulk-filter-unique)
 
-useful anytime import has issues with duplicate rows.
-adding this to each config will slow down import.
+Useful anytime import has issues with duplicate rows.
+Adding this to each config will slow down import.
 
 ```yaml
 filters:
