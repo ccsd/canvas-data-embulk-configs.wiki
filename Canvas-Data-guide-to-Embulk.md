@@ -1,5 +1,3 @@
-Welcome to the canvas-data-embulk-configs wiki!
-
 This page will attempt to provide more context for managing Canvas Data with Embulk
 
 ## Definitions and Defaults
