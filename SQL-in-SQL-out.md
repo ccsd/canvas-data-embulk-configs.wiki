@@ -1,5 +1,5 @@
 ### SQL in SQL out
-Have a staging area and a production environment? why not... 
+Have a staging area and a production environment? You can...
 - Materialize views in production from views in Staging with a Query.
 - Limit your data in production by JOINing down to current term
 
