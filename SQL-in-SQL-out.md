@@ -38,7 +38,7 @@ out:
   user: {{ env.EMBULK_PROD_MSSQLU }}
   password: {{ env.EMBULK_PROD_MSSQLP }}
   database: {{ env.EMBULK_MSSQLDB }}
-  table: sy_enrollment_master
+  table: sy_enrollments
   mode: replace
   insert_method: native
   column_options:
