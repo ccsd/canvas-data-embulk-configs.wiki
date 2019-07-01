@@ -42,32 +42,5 @@ out:
   mode: replace
   insert_method: native
   column_options:
-    global_canvas_id: {type: 'BIGINT NOT NULL', value_type: long}
-    canvas_user_id: {type: 'INT NULL', value_type: int}
-    sis_user_id: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    user_login: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    sortable_name: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    enrollment_type: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    enrollment_status: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    created_at: {value_type: string, timestamp_format: '%Y-%m-%d %H:%M:%S.%L'} 
-    updated_at: {value_type: string, timestamp_format: '%Y-%m-%d %H:%M:%S.%L'} 
-    last_activity_at: {value_type: string, timestamp_format: '%Y-%m-%d %H:%M:%S.%L'} 
-    current_login_at: {value_type: string, timestamp_format: '%Y-%m-%d %H:%M:%S.%L'} 
-    last_login_at: {value_type: string, timestamp_format: '%Y-%m-%d %H:%M:%S.%L'} 
-    course_id: {type: 'BIGINT NOT NULL', value_type: long}
-    canvas_course_id: {type: 'INT NULL', value_type: int}
-    course_sis_id: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    course_name: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    course_section_id: {type: 'BIGINT NOT NULL', value_type: long}
-    canvas_course_section_id: {type: 'INT NULL', value_type: int}
-    default_section: {type: 'VARCHAR(256) NULL', value_type: string}
-    enrollment_term_id: {type: 'BIGINT NOT NULL', value_type: long}
-    canvas_term_id: {type: 'INT NULL', value_type: int}
-    account_id: {type: 'BIGINT NOT NULL', value_type: long}
-    canvas_account_id: {type: 'INT NULL', value_type: int}
-    account_sis_id: {type: 'VARCHAR(256) NULL', value_type: string}
-    department_id: {type: 'BIGINT NOT NULL', value_type: long}
-    department_name: {type: 'NVARCHAR(256) NULL', value_type: nstring}
-    sub_account_id: {type: 'VARCHAR(256) NULL', value_type: string}
-    sub_account_name: {type: 'NVARCHAR(256) NULL', value_type: nstring}
+    ...
 ```
