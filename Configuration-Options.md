@@ -26,4 +26,21 @@ Canvas Data releases new versions with fields marked as deprecated.
 
 Since this data will always be null, the config files can completely remove them.
 
-This may cause breaking issues for users who currently import these fields, but the config files remove, and deprecate these fields using the column filter plugin, and ```# code comments```. see [submission_dim](https://github.com/ccsd/canvas-data-embulk-configs/blob/v4.3.2/mssql/submission_dim.yml.liquid#L45)
+This may cause breaking issues for users who currently import these fields, but the config files remove, and deprecate these fields using the column filter plugin.
+
+Deprecating fields is easy with filter and comments
+```yaml
+filters:
+  - type: column
+    drop_columns:
+      - {name: process_attempts}
+      - {name: has_admin_comment}
+```
+```yaml
+column_options:
+    ...
+    # deprecated # process_attempts: {type: 'INT NULL'}
+    ...
+    # deprecated # has_admin_comment: {type: 'NVARCHAR(256) NULL'}
+    ...
+```
