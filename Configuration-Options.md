@@ -1,4 +1,4 @@
-This page will attempt to provide more context for managing Canvas Data with Embulk
+This page will attempt to provide more context for managing and detailing configuration options.
 
 ### Deprecated fields
 Canvas Data releases new versions with fields marked as deprecated.
