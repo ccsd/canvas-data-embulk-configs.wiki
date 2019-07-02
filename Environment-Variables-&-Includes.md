@@ -1,10 +1,10 @@
 Embulk makes use of [Liquid](https://shopify.github.io/liquid/) for variables and templating.
-https://www.embulk.org/docs/built-in.html#using-variables
 
-The config files do not make use of templating, only environment variables
+The shared config files do not make use of templating, only environment variables.
 Variables can be exported in your profile. The following are configured for each db.
 
 ## Variables
+See https://www.embulk.org/docs/built-in.html#using-variables
 
 ```bash
 # cd setup
