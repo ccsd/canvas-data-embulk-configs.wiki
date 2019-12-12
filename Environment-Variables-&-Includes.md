@@ -7,7 +7,7 @@ Variables can be exported in your profile. The following are configured for each
 See https://www.embulk.org/docs/built-in.html#using-variables
 
 ```bash
-# cd setup
+# path setup
 export CD_FETCHED="/canvas/data/files-fetched"
 export CD_SYNCED="/canvas/data/files-synced"
 export CD_UNPACKED="/canvas/data/files-unpacked"
