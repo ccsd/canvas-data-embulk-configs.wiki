@@ -34,6 +34,12 @@ filters:
     where: workflow_state != 'unsubmitted'
 ```
 
+LIKE and NOT LIKE
+```yaml
+where: course_name REGEXP 'Homeroom'
+where: course_name REGEXP '^((?!Homeroom).)*$'
+```
+
 ## [___embulk-filter-unique___](https://github.com/naota/embulk-filter-unique)
 
 Useful anytime import has issues with duplicate rows.
